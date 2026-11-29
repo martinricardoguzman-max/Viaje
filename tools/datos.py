@@ -20,42 +20,34 @@ VUELOS = {
              checkin="29/05/2027", checkout="06/06/2027"),
 }
 
-# Precio por noche ESTIMADO (BRL, temporada baja mayo + recargo fin de semana largo Corpus Christi 27-30/05).
-# limpieza y comisión plataforma (~14%) incluidas en el total.
+# Precios CONFIRMADOS en Airbnb (total 8 noches mostrado para 12 adultos, USD, 29/05–06/06/2027), verificado 29/11/2026 15:10 ART.
+M="https://a0.muscache.com/im/pictures/"
 CASAS = [
-  dict(id="P1", nombre="Casa junto al mar – Paripueira", zona="Paripueira", link="https://www.airbnb.com/rooms/31201700",
-       cap=15, dorm=5, banos="s/d", playa="Contigua a la Praia de Paripueira", piscina="Sí + jacuzzi", rating="s/d",
-       noche=1300, limpieza=500, traslado=200, tier="Económica"),
-  dict(id="P2", nombre="Tabuba Beach: Familia, Sol y Mar (hasta 24)", zona="Praia de Tabuba – Barra de Sto. Antônio", link="https://www.airbnb.com/rooms/33285090",
-       cap=24, dorm=5, banos="6", playa="Frente a playa de Tabuba", piscina="Sí", rating="Anfitriona Karoline, 7 años",
-       noche=1400, limpieza=500, traslado=260, tier="Económica"),
-  dict(id="P8", nombre="5 suites, piscina, sauna, 300 m de la playa", zona="Praia do Francês", link="https://www.airbnb.com/rooms/48121729",
-       cap=15, dorm=5, banos="5+", playa="300 m", piscina="Sí + sauna", rating="s/d",
-       noche=1500, limpieza=500, traslado=170, tier="Media"),
-  dict(id="P7", nombre="Vila Ipioca – casa frente al mar con piscina", zona="Ipioca (Maceió)", link="https://airbnb.com/h/vilaipioca",
-       cap=16, dorm=4, banos="s/d", playa="Frente al mar", piscina="Sí", rating="s/d",
-       noche=1600, limpieza=500, traslado=200, tier="Media"),
-  dict(id="P3", nombre="Ipioca Hibiscus 6 qt 18 guests pool top", zona="Cond. Hibiscus Beach Club – Ipioca", link="https://www.airbnb.com/rooms/1299264514397669248",
-       cap=18, dorm=6, banos="4,5", playa="Acceso por beach club del condominio", piscina="Sí", rating="s/d",
-       noche=1700, limpieza=600, traslado=200, tier="Media"),
-  dict(id="P5", nombre="Casa 6 quartos Ipioca (anfitriona Carla)", zona="Ipioca (Maceió)", link="https://www.airbnb.com/rooms/37360313",
-       cap=16, dorm=6, banos="6", playa="s/d (verificar)", piscina="s/d", rating="4,83 ★ (12 reseñas)",
-       noche=1800, limpieza=600, traslado=200, tier="Media-alta"),
-  dict(id="P6", nombre="Casarão da Praia 6 Suítes com Ar", zona="Barra de São Miguel", link="https://www.gites.fr/gites_casarao-da-praia-6-suites-com-ar_barra-de-sao-miguel_h7821229_it.htm",
-       cap=14, dorm=6, banos="6", playa="s/d (verificar)", piscina="Sí, privada", rating="s/d",
-       noche=1800, limpieza=600, traslado=170, tier="Media-alta"),
-  dict(id="P4", nombre="Casa 02 / Villa.sauah", zona="Lot. Sauaçuhy – Ipioca", link="https://www.airbnb.com/rooms/29568474",
-       cap=16, dorm=6, banos="5,5", playa="Cerca de la playa, vista al mar", piscina="s/d (verificar)", rating="Superanfitriona Renata, 8 años",
-       noche=1900, limpieza=600, traslado=200, tier="Media-alta"),
-  dict(id="P9", nombre="Casablanca – Lujo 6 suites frente a la playa (Starlink)", zona="Tabuba – Barra de Sto. Antônio", link="https://www.airbnb.com/rooms/750560333377156594",
-       cap=16, dorm=6, banos="7", playa="Frente al mar, piscina elevada", piscina="Sí, elevada vista mar", rating="Superanfitriona Teresinha",
-       noche=2800, limpieza=700, traslado=260, tier="Premium"),
-  dict(id="P10", nombre="Casas Flamboyant – 8 suites a 50 m de la playa", zona="São Miguel dos Milagres", link="https://www.airbnb.com/sao-miguel-dos-milagres-brazil/stays/beach-houses",
-       cap=16, dorm=8, banos="8", playa="50 m", piscina="s/d", rating="s/d",
-       noche=3000, limpieza=800, traslado=450, tier="Premium"),
+  dict(id="C1", nombre="Casa de playa con piscina, cerca del mar", zona="Maceió (litoral norte)", link="https://www.airbnb.com/rooms/53702477",
+       cap=16, dorm=4, camas=8, banos="3,5", rating="4,91 ★ (86 reseñas)", usd=739, cancel="Gratis hasta 28/05/2027", traslado=200, tier="Ultra-económica",
+       img=[M+"hosting/Hosting-53702477/original/3beab473-a302-4a0d-b94b-9e3af328bb23.jpeg?im_w=720", M+"hosting/Hosting-53702477/original/ec12233f-2962-4db9-84fc-34657e5512a5.jpeg?im_w=720"]),
+  dict(id="C2", nombre="Casa 6 dormitorios en Ipioca (Lot. Sauaçuhy)", zona="Ipioca, Maceió", link="https://www.airbnb.com/rooms/37360313",
+       cap=16, dorm=6, camas=15, banos="6", rating="4,8 ★ (15 reseñas)", usd=1584, cancel="No visible – consultar", traslado=200, tier="Económica",
+       img=[M+"17278932-f1b6-40dd-9517-ebb1b3c0a293.jpg?im_w=720", M+"37937b12-e85c-4262-a61f-8bfdfda80576.jpg?im_w=720"]),
+  dict(id="C3", nombre="Casa junto al mar – Paripueira (piscina + jacuzzi)", zona="Paripueira", link="https://www.airbnb.com/rooms/31201700",
+       cap=15, dorm=5, camas=13, banos="4", rating="4,91 ★ (22 reseñas)", usd=1972, cancel="Gratis hasta 29/04/2027", traslado=200, tier="Media",
+       img=[M+"2104364d-9383-454c-b98d-d4960fb7ce34.jpg?im_w=720", M+"4992e908-7dff-4096-99ad-42d512a9faa8.jpg?im_w=720"]),
+  dict(id="C4", nombre="5 suites, piscina y sauna, 300 m de la playa", zona="Praia do Francês", link="https://www.airbnb.com/rooms/48121729",
+       cap=14, dorm=5, camas=10, banos="5", rating="4,75 ★ (28 reseñas)", usd=2157, cancel="Gratis hasta 24/05/2027", traslado=170, tier="Media",
+       img=[M+"miso/Hosting-48121729/original/956ff0ce-2e60-4085-b3ff-b6cc19b777f5.jpeg?im_w=720", M+"miso/Hosting-48121729/original/ec189348-b8fd-438b-97e9-737d82e55df4.jpeg?im_w=720"]),
+  dict(id="C5", nombre="Mansión 7 dormitorios, 16 camas", zona="Barra de São Miguel / Praia do Francês", link="https://www.airbnb.com/rooms/1063087529865701706",
+       cap=16, dorm=7, camas=16, banos="6", rating="5,0 ★ (59 reseñas)", usd=2299, cancel="Gratis hasta 29/04/2027", traslado=170, tier="Mejor precio-calidad",
+       img=[M+"hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA2MzA4NzUyOTg2NTcwMTcwNg%3D%3D/original/e131ea08-c938-47aa-9daa-6c735b1112ff.jpeg?im_w=720", M+"hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA2MzA4NzUyOTg2NTcwMTcwNg%3D%3D/original/4f239643-5562-4344-b6d0-6d97feb9f4bc.jpeg?im_w=720"]),
+  dict(id="C6", nombre="Tabuba Beach: Familia, Sol y Mar (hasta 24)", zona="Praia de Tabuba – Barra de Sto. Antônio", link="https://www.airbnb.com/rooms/33285090",
+       cap=24, dorm=5, camas=15, banos="6", rating="5,0 ★ (22 reseñas)", usd=2399, cancel="Gratis hasta 29/04/2027", traslado=260, tier="Media",
+       img=[M+"4e56433c-416f-4209-9165-b183416350f7.jpg?im_w=720", M+"f607be2c-e383-4a17-81bd-2df5fa92627a.jpg?im_w=720"]),
+  dict(id="C7", nombre="Casablanca – Lujo 6 suites frente al mar (Starlink)", zona="Tabuba – Barra de Sto. Antônio", link="https://www.airbnb.com/rooms/750560333377156594",
+       cap=16, dorm=6, camas=9, banos="7", rating="4,97 ★ (72 reseñas) · Superanfitriona", usd=3718, cancel="Gratis hasta 29/04/2027", traslado=260, tier="Premium",
+       img=[M+"hosting/Hosting-750560333377156594/original/3c3ba7b6-ebc9-4101-b239-5cb312f4360a.jpeg?im_w=720", M+"hosting/Hosting-750560333377156594/original/bdf2f047-324d-462e-a005-3e04012b88e2.jpeg?im_w=720"]),
 ]
+DESCARTADAS = [("Casa 02 / Villa.sauah – Ipioca, 6 dorm., 4,99 ★ (78)", "https://www.airbnb.com/rooms/29568474", "NO disponible en las fechas"),
+               ("Casa Mare – Ipioca, 4 dorm.", "https://www.airbnb.com/rooms/45909918", "NO disponible y solo 9 huéspedes"),
+               ("Ipioca Hibiscus 6 qt 18 guests", "https://www.airbnb.com/rooms/1299264514397669248", "Anuncio sin datos (posiblemente dado de baja)")]
 NOCHES = 8
-def casa_usd(c):
-    return round((c["noche"]*NOCHES*1.14 + c["limpieza"]) / FX_BRL)
-
-COMBOS = [("JS","P1"),("JS","P2"),("JS","P8"),("JS","P7"),("JS","P3"),("LA","P1"),("JS","P4"),("JS","P6"),("LA","P4"),("LA","P9")]
+def casa_usd(c): return c["usd"]
+COMBOS = [("JS",c) for c in ("C1","C2","C3","C4","C5","C6","C7")] + [("LA","C2"),("LA","C5"),("LA","C7")]
