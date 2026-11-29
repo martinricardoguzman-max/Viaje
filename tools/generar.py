@@ -94,7 +94,7 @@ table{{border-collapse:collapse;width:100%;font-size:13px}} th,td{{border-bottom
 <section><h2>Costo por persona según tamaño del grupo (vuelo JetSMART)</h2><div class="wrap"><table><tr><th>Propiedad</th><th>Alojamiento total USD</th><th>12 pax</th><th>14 pax</th><th>16 pax</th></tr>{esc}</table></div></section>
 <section><h2>Vuelos</h2><div class="wrap"><table><tr><th>Aerolínea</th><th>Ida</th><th>Regreso</th><th>Tarifa 1 pax</th><th>Tarifa pp en grupo</th><th>Equipaje (est.)</th><th>Estado</th><th>Link</th></tr>{fl}</table></div>
 <p>Comprar directo: {a('https://jetsmart.com/ar/es/', 'JetSMART')} · {a('https://www.latamairlines.com/ar/es', 'LATAM')} · {a('https://www.voegol.com.br/es', 'GOL')} · {a('https://www.skyscanner.com.ar/transporte/vuelos/mdz/mcz/270528/270606/', 'Skyscanner')} · {a('https://www.kayak.com.ar/flights/MDZ-MCZ/2027-05-28/2027-06-06', 'Kayak')} · {a('https://www.despegar.com.ar/vuelos/mdz/mcz/', 'Despegar')}</p></section>
-<section><h2>Propiedades preseleccionadas</h2><p>Las fotos reales están en cada anuncio (no pudieron descargarse por el bloqueo de red).</p><div class="grid">{cards}</div></section>
+<section><h2>Propiedades preseleccionadas</h2><p>Fotos reales tomadas de cada anuncio de Airbnb.</p><div class="grid">{cards}</div></section>
 <section><h2>Próximos pasos (sin compromiso económico)</h2><ol>
 <li>Preguntar a C5, C2 y C7 por reglas para grupo de amigos y descuento por reserva directa (con LATAM las fechas pasan a 28/05–05/06: reconfirmar). Cancelación gratuita hasta 29/04/2027 en la mayoría → se puede reservar ya con poco riesgo, cuando lo autorices.</li>
 <li>Pedir cotización de van de 15 plazas (ida+vuelta) a 2–3 transferistas locales.</li>
