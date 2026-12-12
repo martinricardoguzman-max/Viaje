@@ -1,0 +1,62 @@
+[
+ {
+  "k": "E2",
+  "tot": 593,
+  "vuelos": 445,
+  "hotel": 86,
+  "noches": 2,
+  "entr": 3,
+  "tras": 60,
+  "dias": 3,
+  "ida": "vie 04/06/2027",
+  "vta": "dom 06/06/2027"
+ },
+ {
+  "k": "E1",
+  "tot": 603,
+  "vuelos": 469,
+  "hotel": 72,
+  "noches": 2,
+  "entr": 3,
+  "tras": 60,
+  "dias": 3,
+  "ida": "vie 09/04/2027",
+  "vta": "dom 11/04/2027"
+ },
+ {
+  "k": "E1",
+  "tot": 624,
+  "vuelos": 454,
+  "hotel": 108,
+  "noches": 3,
+  "entr": 3,
+  "tras": 60,
+  "dias": 3,
+  "ida": "vie 09/04/2027",
+  "vta": "lun 12/04/2027"
+ },
+ {
+  "k": "E2",
+  "tot": 628,
+  "vuelos": 437,
+  "hotel": 129,
+  "noches": 3,
+  "entr": 3,
+  "tras": 60,
+  "dias": 3,
+  "ida": "vie 04/06/2027",
+  "vta": "lun 07/06/2027"
+ },
+ {
+  "k": "E1",
+  "tot": 630,
+  "vuelos": 460,
+  "hotel": 108,
+  "noches": 3,
+  "entr": 3,
+  "tras": 60,
+  "dias": 3,
+  "ida": "jue 08/04/2027",
+  "vta": "lun 12/04/2027"
+ }
+]

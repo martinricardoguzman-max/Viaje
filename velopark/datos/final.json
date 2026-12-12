@@ -1,0 +1,1214 @@
+{
+ "E1": {
+  "name": "1.ª etapa (8–11 abr)",
+  "S": "2027-04-11",
+  "top": [
+   {
+    "kind": "MDZ-BUE + BUE⇄POA i/v",
+    "d": "2027-04-09",
+    "r": "2027-04-12",
+    "ida": "vie 09/04/2027",
+    "vuelta": "lun 12/04/2027",
+    "usd": 454,
+    "ruta_ida": "MDZ→BUE + BUE⇄POA i/v",
+    "ruta_vta": "BUE→MDZ (regreso del i/v a elegir)",
+    "dur_ida": "16 h 50 min",
+    "sale_mdz": "Thu 08/04 18:45",
+    "llega_poa": "Fri 09/04 11:35",
+    "sale_poa": "",
+    "llega_mdz": "",
+    "dur_vta": "",
+    "notas": [
+     "espera 13 h en EZE (pernocte)",
+     "cambio de aeropuerto EZE→AEP",
+     "horario POA→BUE dentro del billete i/v a verificar"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-EZE",
+      "sale": "08/04 18:45",
+      "llega": "08/04 20:24",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-04-08&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida y vuelta (billete i/v; precio total del i/v)",
+      "airline": "LATAM",
+      "ruta": "AEP-POA / regreso POA-AEP el 12/04",
+      "sale": "09/04 10:00",
+      "llega": "09/04 11:35",
+      "escalas": "Nonstop",
+      "dur": "1 hr 35 min",
+      "usd": 359,
+      "url": "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-04-09%20through%202027-04-12&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "JetSMART",
+      "ruta": "AEP-MDZ",
+      "sale": "12/04 19:15",
+      "llega": "12/04 21:14",
+      "escalas": "Nonstop",
+      "dur": "1 hr 59 min",
+      "usd": 56,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20Buenos%20Aires%20on%202027-04-12&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "MDZ-BUE + BUE⇄POA i/v",
+    "d": "2027-04-08",
+    "r": "2027-04-12",
+    "ida": "jue 08/04/2027",
+    "vuelta": "lun 12/04/2027",
+    "usd": 460,
+    "ruta_ida": "MDZ→BUE + BUE⇄POA i/v",
+    "ruta_vta": "BUE→MDZ (regreso del i/v a elegir)",
+    "dur_ida": "21 h 06 min",
+    "sale_mdz": "Thu 08/04 13:44",
+    "llega_poa": "Fri 09/04 10:50",
+    "sale_poa": "",
+    "llega_mdz": "",
+    "dur_vta": "",
+    "notas": [
+     "cambio de aeropuerto EZE→AEP",
+     "horario POA→BUE dentro del billete i/v a verificar"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-EZE",
+      "sale": "08/04 13:44",
+      "llega": "08/04 15:23",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-04-08&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida y vuelta (billete i/v; precio total del i/v)",
+      "airline": "LATAM",
+      "ruta": "AEP-POA / regreso POA-AEP el 12/04",
+      "sale": "08/04 21:45",
+      "llega": "09/04 10:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "13 hr 5 min",
+      "usd": 365,
+      "url": "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-04-08%20through%202027-04-12&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "JetSMART",
+      "ruta": "AEP-MDZ",
+      "sale": "12/04 19:15",
+      "llega": "12/04 21:14",
+      "escalas": "Nonstop",
+      "dur": "1 hr 59 min",
+      "usd": 56,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20Buenos%20Aires%20on%202027-04-12&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-04-09",
+    "r": "2027-04-11",
+    "ida": "vie 09/04/2027",
+    "vuelta": "dom 11/04/2027",
+    "usd": 469,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "16 h 50 min",
+    "sale_mdz": "Thu 08/04 18:45",
+    "llega_poa": "Fri 09/04 11:35",
+    "sale_poa": "Sun 11/04 21:05",
+    "llega_mdz": "Mon 12/04 08:00",
+    "dur_vta": "10 h 55 min",
+    "notas": [
+     "espera 13 h en EZE (pernocte)",
+     "cambio de aeropuerto EZE→AEP"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-EZE",
+      "sale": "08/04 18:45",
+      "llega": "08/04 20:24",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-04-08&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "09/04 10:00",
+      "llega": "09/04 11:35",
+      "escalas": "Nonstop",
+      "dur": "1 hr 35 min",
+      "usd": 229,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-04-09&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas ArgentinasGol",
+      "ruta": "POA-MDZ",
+      "sale": "11/04 21:05",
+      "llega": "12/04 08:00",
+      "escalas": "1 stop (7 hr AEP)",
+      "dur": "10 hr 55 min",
+      "usd": 201,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-04-11&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-04-08",
+    "r": "2027-04-11",
+    "ida": "jue 08/04/2027",
+    "vuelta": "dom 11/04/2027",
+    "usd": 475,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "12 h 08 min",
+    "sale_mdz": "Wed 07/04 20:22",
+    "llega_poa": "Thu 08/04 08:30",
+    "sale_poa": "Sun 11/04 21:05",
+    "llega_mdz": "Mon 12/04 08:00",
+    "dur_vta": "10 h 55 min",
+    "notas": [
+     "cambio de aeropuerto AEP→EZE"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-AEP",
+      "sale": "07/04 20:22",
+      "llega": "07/04 22:01",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-04-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "EZE-POA",
+      "sale": "08/04 02:05",
+      "llega": "08/04 08:30",
+      "escalas": "1 stop (1 hr 55 min GRU)",
+      "dur": "6 hr 25 min",
+      "usd": 235,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-04-08&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas ArgentinasGol",
+      "ruta": "POA-MDZ",
+      "sale": "11/04 21:05",
+      "llega": "12/04 08:00",
+      "escalas": "1 stop (7 hr AEP)",
+      "dur": "10 hr 55 min",
+      "usd": 201,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-04-11&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-04-07",
+    "r": "2027-04-12",
+    "ida": "mié 07/04/2027",
+    "vuelta": "lun 12/04/2027",
+    "usd": 477,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→BUE→MDZ (2 billetes)",
+    "dur_ida": "20 h 40 min",
+    "sale_mdz": "Wed 07/04 11:50",
+    "llega_poa": "Thu 08/04 08:30",
+    "sale_poa": "Mon 12/04 07:15",
+    "llega_mdz": "Mon 12/04 21:14",
+    "dur_vta": "13 h 59 min",
+    "notas": [
+     "cambio de aeropuerto EZE→AEP",
+     "espera 10 h en AEP"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "MDZ-EZE",
+      "sale": "07/04 11:50",
+      "llega": "07/04 13:30",
+      "escalas": "Nonstop",
+      "dur": "1 hr 40 min",
+      "usd": 55,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-04-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "07/04 21:45",
+      "llega": "08/04 08:30",
+      "escalas": "1 stop (6 hr 20 min GRU)",
+      "dur": "10 hr 45 min",
+      "usd": 235,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-04-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "LATAM",
+      "ruta": "POA-AEP",
+      "sale": "12/04 07:15",
+      "llega": "12/04 09:00",
+      "escalas": "Nonstop",
+      "dur": "1 hr 45 min",
+      "usd": 131,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20POA%20on%202027-04-12&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "JetSMART",
+      "ruta": "AEP-MDZ",
+      "sale": "12/04 19:15",
+      "llega": "12/04 21:14",
+      "escalas": "Nonstop",
+      "dur": "1 hr 59 min",
+      "usd": 56,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20Buenos%20Aires%20on%202027-04-12&curr=USD&hl=en"
+     }
+    ]
+   }
+  ],
+  "rt_min": [
+   [
+    592,
+    "2027-04-07",
+    "2027-04-13",
+    "Aerolineas Argentinas",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-04-07%20through%202027-04-13&curr=USD&hl=en"
+   ],
+   [
+    595,
+    "2027-04-07",
+    "2027-04-11",
+    "Aerolineas Argentinas",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-04-07%20through%202027-04-11&curr=USD&hl=en"
+   ],
+   [
+    595,
+    "2027-04-08",
+    "2027-04-13",
+    "Aerolineas ArgentinasGol",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-04-08%20through%202027-04-13&curr=USD&hl=en"
+   ]
+  ]
+ },
+ "E2": {
+  "name": "2.ª etapa (3–6 jun)",
+  "S": "2027-06-06",
+  "top": [
+   {
+    "kind": "MDZ-BUE + BUE⇄POA i/v",
+    "d": "2027-06-04",
+    "r": "2027-06-07",
+    "ida": "vie 04/06/2027",
+    "vuelta": "lun 07/06/2027",
+    "usd": 437,
+    "ruta_ida": "MDZ→BUE + BUE⇄POA i/v",
+    "ruta_vta": "BUE→MDZ (regreso del i/v a elegir)",
+    "dur_ida": "13 h 07 min",
+    "sale_mdz": "Thu 03/06 22:28",
+    "llega_poa": "Fri 04/06 11:35",
+    "sale_poa": "",
+    "llega_mdz": "",
+    "dur_vta": "",
+    "notas": [
+     "espera 9 h en AEP",
+     "horario POA→BUE dentro del billete i/v a verificar"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-AEP",
+      "sale": "03/06 22:28",
+      "llega": "04/06 00:07",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-06-03&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida y vuelta (billete i/v; precio total del i/v)",
+      "airline": "LATAM",
+      "ruta": "AEP-POA / regreso POA-AEP el 07/06",
+      "sale": "04/06 10:00",
+      "llega": "04/06 11:35",
+      "escalas": "Nonstop",
+      "dur": "1 hr 35 min",
+      "usd": 359,
+      "url": "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-06-04%20through%202027-06-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "JetSMART",
+      "ruta": "AEP-MDZ",
+      "sale": "07/06 19:15",
+      "llega": "07/06 21:14",
+      "escalas": "Nonstop",
+      "dur": "1 hr 59 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20Buenos%20Aires%20on%202027-06-07&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "MDZ-BUE + BUE⇄POA i/v",
+    "d": "2027-06-03",
+    "r": "2027-06-07",
+    "ida": "jue 03/06/2027",
+    "vuelta": "lun 07/06/2027",
+    "usd": 443,
+    "ruta_ida": "MDZ→BUE + BUE⇄POA i/v",
+    "ruta_vta": "BUE→MDZ (regreso del i/v a elegir)",
+    "dur_ida": "18 h 46 min",
+    "sale_mdz": "Thu 03/06 13:44",
+    "llega_poa": "Fri 04/06 08:30",
+    "sale_poa": "",
+    "llega_mdz": "",
+    "dur_vta": "",
+    "notas": [
+     "cambio de aeropuerto EZE→AEP",
+     "horario POA→BUE dentro del billete i/v a verificar"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-EZE",
+      "sale": "03/06 13:44",
+      "llega": "03/06 15:23",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-06-03&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida y vuelta (billete i/v; precio total del i/v)",
+      "airline": "LATAM",
+      "ruta": "AEP-POA / regreso POA-AEP el 07/06",
+      "sale": "03/06 21:45",
+      "llega": "04/06 08:30",
+      "escalas": "1 stop (6 hr 20 min GRU)",
+      "dur": "10 hr 45 min",
+      "usd": 365,
+      "url": "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-06-03%20through%202027-06-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "JetSMART",
+      "ruta": "AEP-MDZ",
+      "sale": "07/06 19:15",
+      "llega": "07/06 21:14",
+      "escalas": "Nonstop",
+      "dur": "1 hr 59 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20Buenos%20Aires%20on%202027-06-07&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-06-02",
+    "r": "2027-06-07",
+    "ida": "mié 02/06/2027",
+    "vuelta": "lun 07/06/2027",
+    "usd": 444,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→BUE→MDZ (2 billetes)",
+    "dur_ida": "21 h 35 min",
+    "sale_mdz": "Wed 02/06 13:15",
+    "llega_poa": "Thu 03/06 10:50",
+    "sale_poa": "Mon 07/06 07:15",
+    "llega_mdz": "Mon 07/06 21:14",
+    "dur_vta": "13 h 59 min",
+    "notas": [
+     "espera 10 h en AEP"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-AEP",
+      "sale": "02/06 13:15",
+      "llega": "02/06 14:54",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-06-02&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "02/06 21:45",
+      "llega": "03/06 10:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "13 hr 5 min",
+      "usd": 235,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-06-02&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "LATAM",
+      "ruta": "POA-AEP",
+      "sale": "07/06 07:15",
+      "llega": "07/06 09:00",
+      "escalas": "Nonstop",
+      "dur": "1 hr 45 min",
+      "usd": 131,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20POA%20on%202027-06-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "JetSMART",
+      "ruta": "AEP-MDZ",
+      "sale": "07/06 19:15",
+      "llega": "07/06 21:14",
+      "escalas": "Nonstop",
+      "dur": "1 hr 59 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20Buenos%20Aires%20on%202027-06-07&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-06-04",
+    "r": "2027-06-06",
+    "ida": "vie 04/06/2027",
+    "vuelta": "dom 06/06/2027",
+    "usd": 445,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "13 h 07 min",
+    "sale_mdz": "Thu 03/06 22:28",
+    "llega_poa": "Fri 04/06 11:35",
+    "sale_poa": "Sun 06/06 21:05",
+    "llega_mdz": "Mon 07/06 09:00",
+    "dur_vta": "11 h 55 min",
+    "notas": [
+     "espera 9 h en AEP",
+     "cambio de aeropuerto EZE/AEP dentro del billete (verificar)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-AEP",
+      "sale": "03/06 22:28",
+      "llega": "04/06 00:07",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-06-03&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "04/06 10:00",
+      "llega": "04/06 11:35",
+      "escalas": "Nonstop",
+      "dur": "1 hr 35 min",
+      "usd": 229,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-06-04&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas ArgentinasLATAM",
+      "ruta": "POA-MDZ",
+      "sale": "06/06 21:05",
+      "llega": "07/06 09:00",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "11 hr 55 min",
+      "usd": 177,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-06-06&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-06-02",
+    "r": "2027-06-06",
+    "ida": "mié 02/06/2027",
+    "vuelta": "dom 06/06/2027",
+    "usd": 451,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "21 h 35 min",
+    "sale_mdz": "Wed 02/06 13:15",
+    "llega_poa": "Thu 03/06 10:50",
+    "sale_poa": "Sun 06/06 21:05",
+    "llega_mdz": "Mon 07/06 09:00",
+    "dur_vta": "11 h 55 min",
+    "notas": [
+     "cambio de aeropuerto EZE/AEP dentro del billete (verificar)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-AEP",
+      "sale": "02/06 13:15",
+      "llega": "02/06 14:54",
+      "escalas": "Nonstop",
+      "dur": "1 hr 39 min",
+      "usd": 39,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-06-02&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "02/06 21:45",
+      "llega": "03/06 10:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "13 hr 5 min",
+      "usd": 235,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-06-02&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas ArgentinasLATAM",
+      "ruta": "POA-MDZ",
+      "sale": "06/06 21:05",
+      "llega": "07/06 09:00",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "11 hr 55 min",
+      "usd": 177,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-06-06&curr=USD&hl=en"
+     }
+    ]
+   }
+  ],
+  "rt_min": [
+   [
+    592,
+    "2027-06-02",
+    "2027-06-06",
+    "Aerolineas ArgentinasGol",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-06-02%20through%202027-06-06&curr=USD&hl=en"
+   ],
+   [
+    592,
+    "2027-06-03",
+    "2027-06-06",
+    "Aerolineas ArgentinasGol",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-06-03%20through%202027-06-06&curr=USD&hl=en"
+   ],
+   [
+    592,
+    "2027-06-04",
+    "2027-06-06",
+    "Aerolineas ArgentinasGol",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-06-04%20through%202027-06-06&curr=USD&hl=en"
+   ]
+  ]
+ },
+ "E3": {
+  "name": "3.ª etapa (29 jul–1 ago)",
+  "S": "2027-08-01",
+  "top": [
+   {
+    "kind": "tramos separados",
+    "d": "2027-07-30",
+    "r": "2027-08-01",
+    "ida": "vie 30/07/2027",
+    "vuelta": "dom 01/08/2027",
+    "usd": 485,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "14 h 25 min",
+    "sale_mdz": "Thu 29/07 21:10",
+    "llega_poa": "Fri 30/07 11:35",
+    "sale_poa": "Sun 01/08 21:45",
+    "llega_mdz": "Mon 02/08 08:00",
+    "dur_vta": "10 h 15 min",
+    "notas": [
+     "espera 11 h en AEP (pernocte)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "MDZ-AEP",
+      "sale": "29/07 21:10",
+      "llega": "29/07 22:50",
+      "escalas": "Nonstop",
+      "dur": "1 hr 40 min",
+      "usd": 55,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-07-29&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "30/07 10:00",
+      "llega": "30/07 11:35",
+      "escalas": "Nonstop",
+      "dur": "1 hr 35 min",
+      "usd": 229,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-07-30&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "POA-MDZ",
+      "sale": "01/08 21:45",
+      "llega": "02/08 08:00",
+      "escalas": "1 stop (6 hr 20 min AEP)",
+      "dur": "10 hr 15 min",
+      "usd": 201,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-08-01&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-07-30",
+    "r": "2027-08-02",
+    "ida": "vie 30/07/2027",
+    "vuelta": "lun 02/08/2027",
+    "usd": 485,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "14 h 25 min",
+    "sale_mdz": "Thu 29/07 21:10",
+    "llega_poa": "Fri 30/07 11:35",
+    "sale_poa": "Mon 02/08 08:25",
+    "llega_mdz": "Mon 02/08 14:00",
+    "dur_vta": "5 h 35 min",
+    "notas": [
+     "espera 11 h en AEP (pernocte)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "MDZ-AEP",
+      "sale": "29/07 21:10",
+      "llega": "29/07 22:50",
+      "escalas": "Nonstop",
+      "dur": "1 hr 40 min",
+      "usd": 55,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-07-29&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "30/07 10:00",
+      "llega": "30/07 11:35",
+      "escalas": "Nonstop",
+      "dur": "1 hr 35 min",
+      "usd": 229,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-07-30&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas ArgentinasLATAM",
+      "ruta": "POA-MDZ",
+      "sale": "02/08 08:25",
+      "llega": "02/08 14:00",
+      "escalas": "1 stop (1 hr 40 min AEP)",
+      "dur": "5 hr 35 min",
+      "usd": 201,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-08-02&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-07-28",
+    "r": "2027-08-01",
+    "ida": "mié 28/07/2027",
+    "vuelta": "dom 01/08/2027",
+    "usd": 491,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "18 h 40 min",
+    "sale_mdz": "Wed 28/07 16:10",
+    "llega_poa": "Thu 29/07 10:50",
+    "sale_poa": "Sun 01/08 21:45",
+    "llega_mdz": "Mon 02/08 08:00",
+    "dur_vta": "10 h 15 min",
+    "notas": [],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "MDZ-AEP",
+      "sale": "28/07 16:10",
+      "llega": "28/07 17:50",
+      "escalas": "Nonstop",
+      "dur": "1 hr 40 min",
+      "usd": 55,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-07-28&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "28/07 21:45",
+      "llega": "29/07 10:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "13 hr 5 min",
+      "usd": 235,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-07-28&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "POA-MDZ",
+      "sale": "01/08 21:45",
+      "llega": "02/08 08:00",
+      "escalas": "1 stop (6 hr 20 min AEP)",
+      "dur": "10 hr 15 min",
+      "usd": 201,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-08-01&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-07-28",
+    "r": "2027-08-02",
+    "ida": "mié 28/07/2027",
+    "vuelta": "lun 02/08/2027",
+    "usd": 491,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "18 h 40 min",
+    "sale_mdz": "Wed 28/07 16:10",
+    "llega_poa": "Thu 29/07 10:50",
+    "sale_poa": "Mon 02/08 08:25",
+    "llega_mdz": "Mon 02/08 14:00",
+    "dur_vta": "5 h 35 min",
+    "notas": [],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "MDZ-AEP",
+      "sale": "28/07 16:10",
+      "llega": "28/07 17:50",
+      "escalas": "Nonstop",
+      "dur": "1 hr 40 min",
+      "usd": 55,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-07-28&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "AEP-POA",
+      "sale": "28/07 21:45",
+      "llega": "29/07 10:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "13 hr 5 min",
+      "usd": 235,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-07-28&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas ArgentinasLATAM",
+      "ruta": "POA-MDZ",
+      "sale": "02/08 08:25",
+      "llega": "02/08 14:00",
+      "escalas": "1 stop (1 hr 40 min AEP)",
+      "dur": "5 hr 35 min",
+      "usd": 201,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-08-02&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-07-29",
+    "r": "2027-08-01",
+    "ida": "jue 29/07/2027",
+    "vuelta": "dom 01/08/2027",
+    "usd": 491,
+    "ruta_ida": "MDZ→BUE→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "16 h 30 min",
+    "sale_mdz": "Wed 28/07 18:20",
+    "llega_poa": "Thu 29/07 10:50",
+    "sale_poa": "Sun 01/08 21:45",
+    "llega_mdz": "Mon 02/08 08:00",
+    "dur_vta": "10 h 15 min",
+    "notas": [],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "MDZ-EZE",
+      "sale": "28/07 18:20",
+      "llega": "28/07 20:00",
+      "escalas": "Nonstop",
+      "dur": "1 hr 40 min",
+      "usd": 55,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Buenos%20Aires%20from%20MDZ%20on%202027-07-28&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "EZE-POA",
+      "sale": "29/07 02:05",
+      "llega": "29/07 10:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "8 hr 45 min",
+      "usd": 235,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20Buenos%20Aires%20on%202027-07-29&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "Aerolineas Argentinas",
+      "ruta": "POA-MDZ",
+      "sale": "01/08 21:45",
+      "llega": "02/08 08:00",
+      "escalas": "1 stop (6 hr 20 min AEP)",
+      "dur": "10 hr 15 min",
+      "usd": 201,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-08-01&curr=USD&hl=en"
+     }
+    ]
+   }
+  ],
+  "rt_min": [
+   [
+    592,
+    "2027-07-30",
+    "2027-08-01",
+    "Aerolineas Argentinas",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-07-30%20through%202027-08-01&curr=USD&hl=en"
+   ],
+   [
+    592,
+    "2027-07-30",
+    "2027-08-02",
+    "Aerolineas Argentinas",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-07-30%20through%202027-08-02&curr=USD&hl=en"
+   ],
+   [
+    592,
+    "2027-07-30",
+    "2027-08-03",
+    "Aerolineas Argentinas",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-07-30%20through%202027-08-03&curr=USD&hl=en"
+   ]
+  ]
+ },
+ "E4": {
+  "name": "4.ª etapa (7–10 oct)",
+  "S": "2027-10-10",
+  "top": [
+   {
+    "kind": "tramos separados",
+    "d": "2027-10-07",
+    "r": "2027-10-10",
+    "ida": "jue 07/10/2027",
+    "vuelta": "dom 10/10/2027",
+    "usd": 613,
+    "ruta_ida": "MDZ→SCL→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "27 h 50 min",
+    "sale_mdz": "Wed 06/10 19:00",
+    "llega_poa": "Thu 07/10 22:50",
+    "sale_poa": "Sun 10/10 20:30",
+    "llega_mdz": "Mon 11/10 12:00",
+    "dur_vta": "15 h 30 min",
+    "notas": [
+     "espera 15 h en SCL (pernocte)",
+     "cambio de aeropuerto EZE/AEP dentro del billete (verificar)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-SCL",
+      "sale": "06/10 19:00",
+      "llega": "06/10 20:01",
+      "escalas": "Nonstop",
+      "dur": "1 hr 1 min",
+      "usd": 163,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20SCL%20from%20MDZ%20on%202027-10-06&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "SCL-POA",
+      "sale": "07/10 11:30",
+      "llega": "07/10 22:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "11 hr 20 min",
+      "usd": 202,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20SCL%20on%202027-10-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "LATAM",
+      "ruta": "POA-MDZ",
+      "sale": "10/10 20:30",
+      "llega": "11/10 12:00",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "15 hr 30 min",
+      "usd": 248,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-10-10&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-10-07",
+    "r": "2027-10-11",
+    "ida": "jue 07/10/2027",
+    "vuelta": "lun 11/10/2027",
+    "usd": 613,
+    "ruta_ida": "MDZ→SCL→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "27 h 50 min",
+    "sale_mdz": "Wed 06/10 19:00",
+    "llega_poa": "Thu 07/10 22:50",
+    "sale_poa": "Mon 11/10 19:50",
+    "llega_mdz": "Tue 12/10 12:00",
+    "dur_vta": "16 h 10 min",
+    "notas": [
+     "espera 15 h en SCL (pernocte)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "JetSMART",
+      "ruta": "MDZ-SCL",
+      "sale": "06/10 19:00",
+      "llega": "06/10 20:01",
+      "escalas": "Nonstop",
+      "dur": "1 hr 1 min",
+      "usd": 163,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20SCL%20from%20MDZ%20on%202027-10-06&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "SCL-POA",
+      "sale": "07/10 11:30",
+      "llega": "07/10 22:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "11 hr 20 min",
+      "usd": 202,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20SCL%20on%202027-10-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "LATAM",
+      "ruta": "POA-MDZ",
+      "sale": "11/10 19:50",
+      "llega": "12/10 12:00",
+      "escalas": "1 stop (10 hr 15 min GRU)",
+      "dur": "16 hr 10 min",
+      "usd": 248,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-10-11&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-10-08",
+    "r": "2027-10-10",
+    "ida": "vie 08/10/2027",
+    "vuelta": "dom 10/10/2027",
+    "usd": 625,
+    "ruta_ida": "MDZ→SCL→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "20 h 53 min",
+    "sale_mdz": "Thu 07/10 20:05",
+    "llega_poa": "Fri 08/10 16:58",
+    "sale_poa": "Sun 10/10 20:30",
+    "llega_mdz": "Mon 11/10 12:00",
+    "dur_vta": "15 h 30 min",
+    "notas": [
+     "espera 16 h en SCL (pernocte)",
+     "cambio de aeropuerto EZE/AEP dentro del billete (verificar)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "MDZ-SCL",
+      "sale": "07/10 20:05",
+      "llega": "07/10 21:03",
+      "escalas": "Nonstop",
+      "dur": "58 min",
+      "usd": 180,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20SCL%20from%20MDZ%20on%202027-10-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "SCL-POA",
+      "sale": "08/10 13:55",
+      "llega": "08/10 16:58",
+      "escalas": "Nonstop",
+      "dur": "3 hr 3 min",
+      "usd": 197,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20SCL%20on%202027-10-08&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "LATAM",
+      "ruta": "POA-MDZ",
+      "sale": "10/10 20:30",
+      "llega": "11/10 12:00",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "15 hr 30 min",
+      "usd": 248,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-10-10&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-10-08",
+    "r": "2027-10-11",
+    "ida": "vie 08/10/2027",
+    "vuelta": "lun 11/10/2027",
+    "usd": 625,
+    "ruta_ida": "MDZ→SCL→POA (2 billetes)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "20 h 53 min",
+    "sale_mdz": "Thu 07/10 20:05",
+    "llega_poa": "Fri 08/10 16:58",
+    "sale_poa": "Mon 11/10 19:50",
+    "llega_mdz": "Tue 12/10 12:00",
+    "dur_vta": "16 h 10 min",
+    "notas": [
+     "espera 16 h en SCL (pernocte)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "MDZ-SCL",
+      "sale": "07/10 20:05",
+      "llega": "07/10 21:03",
+      "escalas": "Nonstop",
+      "dur": "58 min",
+      "usd": 180,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20SCL%20from%20MDZ%20on%202027-10-07&curr=USD&hl=en"
+     },
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "SCL-POA",
+      "sale": "08/10 13:55",
+      "llega": "08/10 16:58",
+      "escalas": "Nonstop",
+      "dur": "3 hr 3 min",
+      "usd": 197,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20SCL%20on%202027-10-08&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "LATAM",
+      "ruta": "POA-MDZ",
+      "sale": "11/10 19:50",
+      "llega": "12/10 12:00",
+      "escalas": "1 stop (10 hr 15 min GRU)",
+      "dur": "16 hr 10 min",
+      "usd": 248,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-10-11&curr=USD&hl=en"
+     }
+    ]
+   },
+   {
+    "kind": "tramos separados",
+    "d": "2027-10-06",
+    "r": "2027-10-10",
+    "ida": "mié 06/10/2027",
+    "vuelta": "dom 10/10/2027",
+    "usd": 667,
+    "ruta_ida": "MDZ→POA (1 billete)",
+    "ruta_vta": "POA→MDZ (1 billete)",
+    "dur_ida": "17 h 20 min",
+    "sale_mdz": "Wed 06/10 17:30",
+    "llega_poa": "Thu 07/10 10:50",
+    "sale_poa": "Sun 10/10 20:30",
+    "llega_mdz": "Mon 11/10 12:00",
+    "dur_vta": "15 h 30 min",
+    "notas": [
+     "cambio de aeropuerto EZE/AEP dentro del billete (verificar)",
+     "cambio de aeropuerto EZE/AEP dentro del billete (verificar)"
+    ],
+    "legs": [
+     {
+      "sentido": "ida",
+      "airline": "LATAM",
+      "ruta": "MDZ-POA",
+      "sale": "06/10 17:30",
+      "llega": "07/10 10:50",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "17 hr 20 min",
+      "usd": 419,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20POA%20from%20MDZ%20on%202027-10-06&curr=USD&hl=en"
+     },
+     {
+      "sentido": "vuelta",
+      "airline": "LATAM",
+      "ruta": "POA-MDZ",
+      "sale": "10/10 20:30",
+      "llega": "11/10 12:00",
+      "escalas": "1 stop (Change of airport)",
+      "dur": "15 hr 30 min",
+      "usd": 248,
+      "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20MDZ%20from%20POA%20on%202027-10-10&curr=USD&hl=en"
+     }
+    ]
+   }
+  ],
+  "rt_min": [
+   [
+    713,
+    "2027-10-09",
+    "2027-10-10",
+    "LATAM",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-10-09%20through%202027-10-10&curr=USD&hl=en"
+   ],
+   [
+    777,
+    "2027-10-06",
+    "2027-10-10",
+    "LATAM",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-10-06%20through%202027-10-10&curr=USD&hl=en"
+   ],
+   [
+    777,
+    "2027-10-06",
+    "2027-10-11",
+    "LATAM",
+    "https://www.google.com/travel/flights?q=Flights%20to%20POA%20from%20MDZ%20on%202027-10-06%20through%202027-10-11&curr=USD&hl=en"
+   ]
+  ]
+ }
+}
